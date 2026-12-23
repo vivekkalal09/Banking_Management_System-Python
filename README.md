@@ -127,7 +127,7 @@ Some features that could be added in future versions:
 Aspiring AI-Powered Data Analyst | Python Developer | Data Analytics Enthusiast
 
 - GitHub: https://github.com/vivekkalal09
-- LinkedIn: https://www.linkedin.com/vivekkalal09
+- LinkedIn: https://www.linkedin.com/in/vivekkalal09/
 
 ## ⭐ Support
 
